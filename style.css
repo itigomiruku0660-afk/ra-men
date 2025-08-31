@@ -1,0 +1,154 @@
+@charset "UTF-8";
+body{
+    width: 400px;
+    margin: auto;
+    text-align: center;
+    height: 100%;
+    background-color: #d2bf82;
+}
+.humburger{
+    margin-right: 17px;
+}
+.search{
+    margin-left: 17px;
+}
+#title{
+    border-bottom: 1px solid #a63739;
+    width: 393px;
+    margin-bottom: 20px;
+}
+#indicator{
+    margin-top: 25px;
+}
+#category{
+    width: 350px;
+    margin: auto;
+}
+#category-1{
+    margin-top: 30px;
+}
+#category-2{
+    margin-top: 30px;
+}
+#category-3{
+    margin-top: 30px;
+}
+#category-4{
+    margin-top: 30px;
+}
+#homeindicator{
+    margin-top: 30px;
+}
+
+.name{
+    margin-top: 25px;
+}
+.info{
+    margin-top: 25px;
+}
+.button{
+    margin-top: 25px;
+}
+#ra-men1{
+    float: left;
+    margin-top: 30px;
+}
+#ra-men2{
+    float: left;
+    margin-left: 30px;
+    margin-top: 30px;
+}
+#ra-men3{
+    float: left;
+    margin-top: 30px;
+}
+#ra-men4{
+    float: left;
+    margin-left: 30px;
+    margin-top: 30px;
+}
+
+#men{
+    float: left;
+    margin-top: 100px;
+}
+#main{
+    margin: auto;
+    width: 500px;
+}
+.menu-1{
+    margin-top: 20px;
+}
+.menu-2{
+    margin-top: 20px;
+}
+.menu-3{
+    margin-top: 20px;
+}
+.menu-4{
+    margin-top: 20px;
+}
+.close-2{
+    margin-top: 20px;
+}
+.map{
+    margin-top: 30px;
+    margin-bottom: 30px;
+    margin-left: -40px;
+    width: 500px;
+}
+.slider { 
+    width: 393px;     
+    height: 168px; 
+    overflow: hidden;  
+    margin: 0 auto;    
+} 
+.slider-item { 
+    width: 393px; 
+    float: left;       
+} 
+.slider-inner { 
+    width: 300%; 
+    animation: slider 10s infinite ease; 
+} 
+@keyframes slider { 
+0%{ 
+    transform: translateX(0); 
+} 
+33%{ 
+    transform: translateX(-393px); 
+} 
+66%{ 
+    transform: translateX(-786px); 
+} 
+100%{ 
+    transform: translateX(0);
+}
+}
+#toppage{
+    margin-top: 30px;
+}
+@media screen and (max-width:390px){
+    #category{
+        margin-right: 35px;
+    }
+    #menu1{
+        margin-left: 10px;
+    }
+    #menu2{
+        margin-left: 10px;
+    }
+        #menu3{
+        margin-left: 10px;
+    }
+        #menu4{
+        margin-left: 10px;
+    }
+    #men{
+        margin-left: 15px;
+    }
+    .map{
+        width: 390px;
+        margin-left: -2px;
+    }
+}
